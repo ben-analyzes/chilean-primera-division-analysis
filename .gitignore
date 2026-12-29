@@ -1,0 +1,10 @@
+
+# Ignore all private data files
+Data/
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore Jupyter checkpoint folders
+.ipynb_checkpoints/
